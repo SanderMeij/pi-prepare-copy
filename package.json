@@ -1,0 +1,19 @@
+{
+  "name": "pi-prepare-copy",
+  "version": "0.1.0",
+  "description": "Stage paste-ready text from Pi for deliberate, exact clipboard copying",
+  "private": true,
+  "type": "module",
+  "keywords": ["pi-package"],
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*",
+    "typebox": "*"
+  },
+  "pi": {
+    "extensions": ["extensions/prepare-copy.ts"]
+  }
+}
